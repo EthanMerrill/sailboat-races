@@ -46,5 +46,9 @@
     "prettier-plugin-merge": "^0.7.2",
     "prettier-plugin-organize-imports": "^4.1.0",
     "prettier-plugin-tailwindcss": "^0.6.9"
+  },
+  "overrides": {
+    "rollup": "4.59.0",
+    "picomatch": "2.3.2"
   }
 }
